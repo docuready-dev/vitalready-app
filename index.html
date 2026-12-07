@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - ViTal Ready</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f6fb;
+      --muted: #98a4b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #142238 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.72;
+      padding: 44px 20px;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+    .brand img { width: 52px; height: 52px; border-radius: 12px; }
+    h1 { font-size: 1.85rem; line-height: 1.2; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+    h2 { font-size: 1.12rem; margin: 24px 0 8px; color: var(--accent); }
+    p, li { color: #d6dfee; font-size: 0.98rem; }
+    ul { padding-left: 22px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
+    .footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <img src="logo/ViTalReady%20Logo.png" alt="ViTal Ready Logo" />
+      <div>
+        <h1>Privacy Policy for ViTal Ready</h1>
+        <p class="meta">Effective Date: December 2026 | Developer: DocuReady Dev</p>
+      </div>
+    </div>
+
+    <p><strong>ViTal Ready</strong> stores all data locally on your device and collects, transmits, or shares nothing. Your daily health logs, hydration counts, workout records, and reminder settings remain strictly under your control.</p>
+
+    <h2>1. Zero Data Collection &amp; Zero Network Access</h2>
+    <p>ViTal Ready does not request the Android <code>INTERNET</code> permission. The application contains no analytics SDKs, no crash telemetry, no advertising trackers, no user accounts, and no external servers. Nothing ever leaves your phone.</p>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>All milestone completions, water and fat-budget logs, workout set progress, and alarm sound selections are saved solely in local on-device app storage. You can reset your daily state at any time inside the app or permanently erase all stored data by uninstalling the app.</p>
+
+    <h2>3. Device Permissions Used</h2>
+    <ul>
+      <li><strong>Notifications &amp; Exact Alarms</strong> (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>): Used solely to fire the local meal, supplement, and hydration reminders you configure.</li>
+      <li><strong>Boot Recovery &amp; Audible Playback</strong> (<code>RECEIVE_BOOT_COMPLETED</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>): Used only to restore scheduled local alarms after a device reboot and play your chosen alarm audio.</li>
+    </ul>
+
+    <h2>4. Third-Party Sharing</h2>
+    <p>Because ViTal Ready operates 100% offline with zero network permissions, no data is shared with DocuReady Dev or any third party.</p>
+
+    <h2>5. Contact &amp; Official Releases</h2>
+    <p>Questions or feedback can be submitted via the <a href="https://github.com/docuready-dev/vitalready-app/issues">ViTal Ready GitHub repository</a>.</p>
+
+    <div class="footer">
+      <span>By DocuReady Dev</span>
+      <span><a href="https://github.com/docuready-dev/vitalready-app">Back to GitHub Showcase &amp; APK Downloads</a></span>
+    </div>
+  </main>
+</body>
+</html>
