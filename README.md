@@ -65,5 +65,5 @@ Grab the signed Android release APK directly from **[Releases](https://github.co
 
 <div align="center">
   <p>By</p>
-  <img src="logo/Docuready%20dev%20Logo-Black%20transparent.png" alt="DocuReady Dev" width="110" />
+  <img src="logo/Docuready%20dev%20Logo%20white.png" alt="DocuReady Dev" width="110" />
 </div>
