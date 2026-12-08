@@ -16,7 +16,7 @@
 </div>
 
 <p align="center">
-  <img src="media/creatives/play_store_feature_1024x500.png" alt="ViTal Ready Feature Banner" width="100%" />
+  <img src="media/creatives/play%20store%20feature%201024x500.png" alt="ViTal Ready Feature Banner" width="100%" />
 </p>
 
 ---
@@ -47,18 +47,18 @@ Grab the signed Android release APK directly from **[Releases](https://github.co
 
 | Launch Splash | Today Hero & Rings | Milestones Timeline | Workout & Rest Timer | Protocol Guardrails | Alarm Sound Sheet |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="media/screenshots/01_opening_splash.png" width="145" /> | <img src="media/screenshots/02_today_hero_timeline.png" width="145" /> | <img src="media/screenshots/03_today_milestones_detail.png" width="145" /> | <img src="media/screenshots/04_workout_sets_timer.png" width="145" /> | <img src="media/screenshots/05_protocol_targets_playbook.png" width="145" /> | <img src="media/screenshots/06_alarm_sounds_sheet.png" width="145" /> |
+| <img src="media/screenshots/01%20opening%20splash.png" width="145" /> | <img src="media/screenshots/02%20today%20hero%20timeline.png" width="145" /> | <img src="media/screenshots/03%20today%20milestones%20detail.png" width="145" /> | <img src="media/screenshots/04%20workout%20sets%20timer.png" width="145" /> | <img src="media/screenshots/05%20protocol%20targets%20playbook.png" width="145" /> | <img src="media/screenshots/06%20alarm%20sounds%20sheet.png" width="145" /> |
 
 ### Brand Creatives & Editorial Highlights
 
 | Square Campaign Visual | Carousel Showcase | Minimal Aesthetic | Routine Rhythm |
 | :---: | :---: | :---: | :---: |
-| <img src="media/creatives/social_ad_square_1080x1080.png" width="210" /> | <img src="media/creatives/social_carousel_4x5_1080x1350.png" width="210" /> | <img src="media/minimal_posters/02_obsidian_velvet_aura.png" width="210" /> | <img src="media/flyers/flyer_03_warm_routine_rhythm.png" width="210" /> |
+| <img src="media/creatives/social%20ad%20square%201080x1080.png" width="210" /> | <img src="media/creatives/social%20carousel%204x5%201080x1350.png" width="210" /> | <img src="media/minimal_posters/02%20obsidian%20velvet%20aura.png" width="210" /> | <img src="media/flyers/flyer%2003%20warm%20routine%20rhythm.png" width="210" /> |
 
 ### Video Showcases & Media Library
 
-- **120Hz Walkthrough Showcase**: [media/ViTal_Ready_Ad_Showcase.mp4](media/ViTal_Ready_Ad_Showcase.mp4) (`720x1480`, `120 fps`)
-- **Street Banner Promo (60fps)**: [media/ViTal_Ready_Street_Banner_Ad_60fps.mp4](media/ViTal_Ready_Street_Banner_Ad_60fps.mp4)
+- **120Hz Walkthrough Showcase**: [media/ViTal%20Ready%20Ad%20Showcase.mp4](media/ViTal%20Ready%20Ad%20Showcase.mp4) (`720x1480`, `120 fps`)
+- **Street Banner Promo (60fps)**: [media/ViTal%20Ready%20Street%20Banner%20Ad%2060fps.mp4](media/ViTal%20Ready%20Street%20Banner%20Ad%2060fps.mp4)
 - **Full Media Collections**: [creatives/](media/creatives/), [screenshots/](media/screenshots/), [foldable_screenshots/](media/foldable_screenshots/), [flyers/](media/flyers/), [instagram/](media/instagram/), and [minimal_posters/](media/minimal_posters/)
 
 ---
